@@ -1,7 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import profileImg from '/What.jpg';
-import comcastLogo from '/stempel3.png';
-import dentsuLogo from '/Elkom.png';
+import dansLogo from '/stempel3.png';
+import elkomLogo from '/Elkom.png';
+import bangkitLogo from '/Bangkit.png';
+import indobotLogo from '/Indobot.png';
+import plnLogo from '/pln.png';
+import ganxuLogo from '/gansu.png';
 import { sendEmail } from './emailService';
 
 const Portfolio = () => {
@@ -769,7 +773,7 @@ const Portfolio = () => {
         company: 'DANS Elektronik - Owner',
         title: 'Technician – Service Repairing',
         duration: 'Jul 2022 – Mar 2025',
-        icon: <img src={comcastLogo} alt="DANS Elektronik" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        icon: <img src={dansLogo} alt="DANS Elektronik" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
         description: 'Have repaired of home appliances with 90% success rate, Assisted students in making and developing microcontroller-based thesis tools',
         highlights: ['🎯 Repair - Home Aplication Elektronics', '⚡ Mikrokontroler', '📊 Soldering', '🤖 IoT integration']
       },
@@ -777,7 +781,7 @@ const Portfolio = () => {
         company: 'Bengkulu University',
         title: 'Laboratory Assistant in Electronics and Telecommunication',
         duration: 'Mar 2022 – Jul 2024',
-        icon: <img src={dentsuLogo} alt="ELKOM" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        icon: <img src={elkomLogo} alt="ELKOM" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
         description: 'Teaching & practice students in Electronics and Telecommunications courses, Guiding Students in conducting Radio Frequency Experiments, and Teaching practice students about embedded systems and Arduino programming.',
         highlights: ['🔗 Teaching & Practice', '🔄 Elektronics', '📦 Comunication Protocol', '📈 Arduino NRF2ln01']
       }
@@ -1024,6 +1028,410 @@ const Portfolio = () => {
             gap: '32px',
           }}>
             {projects.map((project, index) => (
+              <Card key={project.title} hover={true} style={{ height: 'fit-content' }}>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  marginBottom: '24px',
+                }}>
+                  <div style={{
+                    width: '60px',
+                    height: '60px',
+                    borderRadius: '16px',
+                    background: colors.white,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: '1.8rem',
+                    marginRight: '16px',
+                    boxShadow: '0 8px 20px rgba(0, 0, 0, 0.1)',
+                  }}>
+                    {project.icon}
+                  </div>
+                  <h3 style={{
+                    fontSize: '1.4rem',
+                    fontWeight: '700',
+                    color: colors.dark,
+                    margin: 0,
+                  }}>
+                    {project.title}
+                  </h3>
+                </div>
+
+                <p style={{
+                  color: colors.gray,
+                  lineHeight: '1.7',
+                  marginBottom: '24px',
+                  fontSize: '1rem',
+                }}>
+                  {project.description}
+                </p>
+
+                <div style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  gap: '8px',
+                  marginBottom: '24px',
+                }}>
+                  {project.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      style={{
+                        background: 'rgba(0, 200, 83, 0.1)',
+                        color: colors.primary,
+                        padding: '4px 12px',
+                        borderRadius: '12px',
+                        fontSize: '0.85rem',
+                        fontWeight: '500',
+                      }}
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <div style={{
+                  display: 'flex',
+                  gap: '12px',
+                  flexWrap: 'wrap',
+                }}>
+                  {project.links.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        background: link.type === 'demo' 
+                          ? colors.white
+                          : 'transparent',
+                        color: link.type === 'demo' ? colors.dark : colors.primary,
+                        border: link.type === 'demo' ? `2px solid ${colors.dark}` : `2px solid ${colors.primary}`,
+                        borderRadius: '12px',
+                        padding: '8px 16px',
+                        textDecoration: 'none',
+                        fontSize: '0.9rem',
+                        fontWeight: '600',
+                        transition: 'all 0.3s ease',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '6px',
+                      }}
+                      onMouseEnter={(e) => {
+                        if (link.type === 'demo') {
+                          (e.target as HTMLElement).style.transform = 'translateY(-2px)';
+                          (e.target as HTMLElement).style.background = colors.dark;
+                          (e.target as HTMLElement).style.color = colors.white;
+                          (e.target as HTMLElement).style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.3)';
+                        } else {
+                          (e.target as HTMLElement).style.background = colors.dark;
+                          (e.target as HTMLElement).style.color = colors.white;
+                         (e.target as HTMLElement).style.transform = 'translateY(-2px)';
+                        }
+                      }}
+                      onMouseLeave={(e) => {
+                        if (link.type === 'demo') {
+                          (e.target as HTMLElement).style.transform = 'translateY(0)';
+                          (e.target as HTMLElement).style.background = `linear-gradient(135deg, ${colors.primary}, ${colors.secondary})`;
+                          (e.target as HTMLElement).style.color = colors.white;
+                          (e.target as HTMLElement).style.boxShadow = 'none';
+                        } else {
+                         (e.target as HTMLElement).style.background = 'transparent';
+                          (e.target as HTMLElement).style.color = colors.primary;
+                          (e.target as HTMLElement).style.transform = 'translateY(0)';
+                        }
+                      }}
+                    >
+                      {link.type === 'demo' ? '↗️' : <GitHubIcon />} {link.label}
+                    </a>
+                  ))}
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  };
+
+  //Internship Section
+  const InternshipSection = () => {
+    const internships = [
+      {
+        company: 'PT. Indonesia Power - Hydropower Plant (PLTA)',
+        title: 'Maintenance role – Inspection',
+        duration: 'May 2023 – June 2023',
+        icon: <img src={plnLogo} alt="Indonesia Powerr" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        description: 'Carry out maintenance of electrical machines (transformers and generators), Monitor the electrical output level of each generator unit, Conduct practical work on hydroelectric power generation systems',
+        highlights: ['🎯 Maintenance', '⚡ Generator', '📊 Inspection', '🤖 Hydropower Plant']
+      },
+      {
+        company: 'PT. Gans Energi Indonesia - Steam Power Plant (PLTU)',
+        title: 'Maintenance role – Inspection',
+        duration: 'Feb 2023 – Apr 2023',
+        icon: <img src={ganxuLogo} alt="Power China" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        description: 'Running Maintenance of Rotating Equipment, Helping to check the vibration level on rotating machines, Training material about PLTU, K3 and about the company',
+        highlights: ['🔗 Pratical Work', '🔄 CCR room', '📦 K3 Practice', '📈 Measuring']
+      },
+      {
+        company: 'Bangkit Academy – MSIB Program', 
+        title: 'Machine Learning Specialization',
+        duration: 'Aug 2023 – Jan 2024',
+        icon: <img src={bangkitLogo} alt="Bangkit Academy" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        description: '   Learn the concept and implementation of Machine Learning, including supervised & unsupervised learning. Working on a data-driven final project applied in an industrial case study. Using Python, TensorFlow, and data processing techniques to build AI models',
+        highlights: ['🔗 Study Independent', '🔄 Python Programing', '📦 LLM Integration', '📈 Project Implementation']
+      },
+      {
+        company: 'Indobot Academy – MSIB Program',
+        title: 'Internet of Things Engineer',
+        duration: 'Feb 2024 – Jun 2024',
+        icon: <img src={indobotLogo} alt="Indobot Academy" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
+        description: 'Learn the basics to implementation of Internet of Things (IoT) in various projects. Using microcontrollers (ESP32, Arduino) and sensors to build IoT systems. Develop cloud-connected IoT applications and monitoring dashboards. Developed a prototype heart monitoring device using ESP32 and Firebase',
+        highlights: ['🔗 IoT Integration', '🔄 Firebase Database', '📦 Arduino Programing', '📈 Electrionics Explore']
+      }
+    ];
+
+    return (
+      <section
+        id="internship"
+        style={{
+          padding: '80px 32px',
+          background: colors.white,
+          minHeight: '80vh',
+        }}
+      >
+        <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+          <div style={{
+            textAlign: 'center',
+            marginBottom: '60px',
+          }}>
+                      <h2 style={{
+            fontSize: '3rem',
+            fontWeight: '800',
+            color: colors.dark,
+            marginBottom: '24px',
+          }}>
+            Internship Experience
+          </h2>
+          <div style={{
+            width: '80px',
+            height: '4px',
+            background: colors.white,
+            borderRadius: '2px',
+            margin: '0 auto',
+          }} />
+          </div>
+
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '32px',
+          }}>
+            {internships.map((exp, index) => (
+              <Card key={exp.company} hover={true}>
+                <div style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'auto 1fr',
+                  gap: '32px',
+                  alignItems: 'start',
+                }}>
+                  <div style={{
+                    width: '80px',
+                    height: '80px',
+                    borderRadius: '20px',
+                    background: colors.white,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: '2rem',
+                    boxShadow: '0 10px 30px rgba(0, 0, 0, 0.1)',
+                    transition: 'all 0.3s ease',
+                    cursor: 'pointer',
+                  }}
+                  onMouseEnter={(e) => {
+                    (e.target as HTMLElement).style.background = colors.dark;
+                    (e.target as HTMLElement).style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.3)';
+                  }}
+                  onMouseLeave={(e) => {
+                    (e.target as HTMLElement).style.background = colors.white;
+                    (e.target as HTMLElement).style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+                  }}
+                  >
+                    {exp.icon}
+                  </div>
+                  
+                  <div>
+                    <div style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'start',
+                      marginBottom: '16px',
+                      flexWrap: 'wrap',
+                      gap: '16px',
+                    }}>
+                      <div>
+                        <h3 style={{
+                          fontSize: '1.5rem',
+                          fontWeight: '700',
+                          color: colors.dark,
+                          marginBottom: '8px',
+                        }}>
+                          {exp.title}
+                        </h3>
+                        <div style={{
+                          fontSize: '1.2rem',
+                          color: colors.primary,
+                          fontWeight: '600',
+                        }}>
+                          {exp.company}
+                        </div>
+                      </div>
+                      
+                      <div style={{
+                        background: `linear-gradient(135deg, ${colors.primary}20, ${colors.secondary}20)`,
+                        color: colors.primary,
+                        padding: '8px 16px',
+                        borderRadius: '12px',
+                        fontSize: '0.9rem',
+                        fontWeight: '600',
+                        border: `1px solid ${colors.primary}30`,
+                      }}>
+                        {exp.duration}
+                      </div>
+                    </div>
+
+                    <p style={{
+                      color: colors.gray,
+                      lineHeight: '1.8',
+                      marginBottom: '24px',
+                      fontSize: '1.1rem',
+                    }}>
+                      {exp.description}
+                    </p>
+
+                    <div style={{
+                      display: 'flex', 
+                      flexWrap: 'wrap',
+                      gap: '12px',
+                    }}>
+                      {exp.highlights.map((highlight, i) => (
+                        <span
+                          key={i}
+                          style={{
+                            background: 'rgba(0, 200, 83, 0.1)',
+                            color: colors.primary,
+                            padding: '6px 12px',
+                            borderRadius: '20px',
+                            fontSize: '0.9rem',
+                            fontWeight: '500',
+                          }}
+                        >
+                          {highlight}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  };
+
+  //Organization Section
+  const OrganizationSection = () => {
+    const organizations = [
+      {
+        title: 'SPACECORE',
+        description: 'Built an device Weather Forecasting, uses Current weather and forecast - OpenWeatherMap for intelligent matching.',
+        icon: '🌦',
+        tags: ['OpenWeatherMap', 'Arduino', 'ESP8266', 'IoT', 'API Key'],
+        links: [
+          { label: 'Video Demo', url: 'https://www.tiktok.com/@delektronics/video/7432196152742759686?is_from_webapp=1&sender_device=pc&web_id=7427748074817553938', type: 'demo'},
+          { label: 'GitHub', url: 'https://github.com/sahat17/Space_Core', type: 'code' }
+        ]
+      },
+      {
+        title: 'GLURICOL',
+        description: 'Built a application of technological innovation with a project entitled GLURICOL CHECKER  MEDICAL  HOME  Based  on  IoT  Monitoring  and  NON-Invasive:  3  In  1  Medical  Device  Innovation  to  measure  Uric  Acid, Cholesterol and Blood Sugar Levels.',
+        icon: '📄',
+        tags: ['Firebase', 'MIT APP Inventor', 'Arduino', 'ESP32', 'IoT'],
+        links: [
+          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_inovasiteknologi-iot-noninvasif-activity-7264428924762234881-nlHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' },
+          { label: 'GitHub', url: 'https://github.com/sahat17/Gluricol', type: 'code' }
+        ]
+      },
+      {
+        title: 'AUPLINGS',
+        description: 'Built a application of science and technology with a project entitled "AUPLINGS (Automatic Plant Watering System) Based on IoT (Internet of Things) with Solar Cell Panel Partner of Bengkulu City Flower Plant Depot',
+        icon: '⌨️',
+        tags: ['Blynk', 'Arduino', 'ESP32', 'IoT'],
+        links: [
+          { label: 'Documentation', url: 'https://drive.google.com/drive/folders/15dLaONwSouKztegQfU-IqK49rgxL8-Cz?usp=sharing', type: 'demo'},
+          { label: 'GitHub', url: 'https://github.com/sahat17/AUPLINGS', type: 'code' }
+        ]
+      },
+      {
+        title: 'pH Meausure IoT System',
+        description: 'Designed and implemented a device to measure pH using ESP32 and display monitorig to Tginspeak.',
+        icon: '🌐',
+        tags: ['Thingspeak', 'Arduino IDE', 'ESP32', 'Encoder-Decoder'],
+        links: [
+          { label: 'LinkedIn post', url: '', type: 'demo'},
+          { label: 'GitHub', url: 'https://github.com/ek-sai/Machine_Transliteration', type: 'code' }
+        ]
+      },
+      {       
+        title: 'IoT Weather Station',
+        description: 'Developed a device realtime weather station monitoring using ESP32 and Arduino IoT Aplocation.',
+        icon: '🤝',
+        tags: ['Arduino Cloud', 'Weather Station', 'ESP32', 'IoT'],
+        links: [
+          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_my-joki-skripsi-is-done-i-finish-the-project-activity-7255494699166138368-YaRA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' },
+          { label: 'GitHub', url: 'https://github.com/ek-sai/Meeting_Agent', type: 'code' }
+        ]
+      }
+    ];
+
+    return (
+      <section
+        id="organizations"
+              style={{
+        padding: '80px 32px',
+        background: colors.white,
+        minHeight: '80vh',
+      }}
+      >
+        <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+          <div style={{
+            textAlign: 'center',
+            marginBottom: '60px',
+          }}>
+                      <h2 style={{
+            fontSize: '3rem',
+            fontWeight: '800',
+            color: colors.dark,
+            marginBottom: '24px',
+          }}>
+            Organization Experience
+          </h2>
+          <div style={{
+            width: '80px',
+            height: '4px',
+            background: colors.white,
+            borderRadius: '2px',
+            margin: '0 auto',
+          }} />
+          </div>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
+            gap: '32px',
+          }}>
+            {organizations.map((project, index) => (
               <Card key={project.title} hover={true} style={{ height: 'fit-content' }}>
                 <div style={{
                   display: 'flex',
@@ -1647,6 +2055,8 @@ const Portfolio = () => {
       <SkillsSection />
       <ExperienceSection />
       <ProjectsSection />
+      <InternshipSection />
+      <OrganizationSection />
       <ContactSection />
       <Footer />
     </div>
