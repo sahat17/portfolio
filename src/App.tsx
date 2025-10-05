@@ -266,7 +266,7 @@ const Portfolio = () => {
       color: colors.dark,
       fontFamily: 'monospace',
     }}>
-      SM_
+      SML
     </div>
   );
 
@@ -315,35 +315,35 @@ const Portfolio = () => {
   );
   
   const TensorFlowIcon = () => (
-    <img src="/arduino.png" alt="Arduino" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/arduino.png" alt="Arduino IDE" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const PyTorchIcon = () => (
-    <img src="/pytorch.png" alt="PyTorch" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/pytorch.png" alt="Embedded System" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const AWSIcon = () => (
-    <img src="/aws.png" alt="AWS" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/aws.png" alt="IoT" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const MLOpsIcon = () => (
-    <img src="/mlops.png" alt="MLOps" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/mlops.png" alt="Firebase" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const LangChainIcon = () => (
-    <img src="/langchain.png" alt="LangChain" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/langchain.png" alt="TensorFlow" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const LangGraphIcon = () => (
-    <img src="/langgraph.png" alt="LangGraph" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/langgraph.png" alt="Schematic Design" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const HuggingFaceIcon = () => (
-    <img src="/huggingface.png" alt="HuggingFace" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/huggingface.png" alt="GUI Design" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   
   const DockerIcon = () => (
-    <img src="/docker.png" alt="Docker" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+    <img src="/docker.png" alt="Sensor Integration" style={{ width: 32, height: 32, objectFit: 'contain' }} />
   );
   const LinkedInIcon = () => (
     <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#0077B5" d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-9h3v9zm-1.5-10.28c-.97 0-1.75-.79-1.75-1.75s.78-1.75 1.75-1.75 1.75.79 1.75 1.75-.78 1.75-1.75 1.75zm13.5 10.28h-3v-4.5c0-1.08-.02-2.47-1.5-2.47-1.5 0-1.73 1.17-1.73 2.39v4.58h-3v-9h2.89v1.23h.04c.4-.75 1.38-1.54 2.84-1.54 3.04 0 3.6 2 3.6 4.59v5.72z"/></svg>
@@ -425,7 +425,7 @@ const Portfolio = () => {
           maxWidth: '600px',
           margin: '0 auto 48px',
         }}>
-          I'm Sahat, a IoT Engineer passionate about building efficient and scalable solutions
+          I'm Sahat, a Technician and IoT Engineer passionate about building efficient and scalable solutions
         </p>
 
         <div style={{
@@ -548,7 +548,7 @@ const Portfolio = () => {
               (e.target as HTMLElement).style.boxShadow = 'none';
             }}
           >
-            Resume
+            My Resume
           </a>
         </div>
       </div>
@@ -631,8 +631,8 @@ const Portfolio = () => {
               fontSize: '1.1rem',
               textAlign: 'center',
             }}>
-              With Internship Experience at PLTA & PLTU as Maintanance Role,  
-              Study Independen at Bangkit Academy as Machine Learning & Indobot Academy as IoT role.
+              With 3+ years of experience as a technician in my own business and Internship Experience at PLTA & PLTU as Maintanance Role,  
+              Study Independen Machine Learning at Bangkit Academy and  IoT role at Indobot Academy, as the provincial champion inovation.
             </p>
             
             <div style={{ textAlign: 'left', marginTop: '32px' }}>
@@ -653,7 +653,7 @@ const Portfolio = () => {
                 <strong>B.Eng. in Electrical Engineering</strong><br />
                 Bengkulu University<br />
                 <br />
-                Specialized in IoT Engineer - Automation Engineer, Embedded System
+                Specialized in IoT Engineer | Automation Engineer | Embedded System | Instrumentation Control
               </p>
             </div>
           </Card>
@@ -668,14 +668,14 @@ const Portfolio = () => {
   const SkillsSection = () => {
     const skills = [
       { name: 'Python', icon: <PythonIcon /> },
-      { name: 'Arduino', icon: <TensorFlowIcon /> },
-      { name: 'Firebase', icon: <PyTorchIcon /> },
-      { name: 'Soldering', icon: <HuggingFaceIcon /> },
-      { name: 'Elektronics', icon: <LangChainIcon /> },
-      { name: 'Embedded system', icon: <LangGraphIcon /> },
-      { name: 'IoT', icon: <AWSIcon /> },
-      { name: 'Sensor ', icon: <DockerIcon /> },
-      { name: 'Automation', icon: <MLOpsIcon /> },
+      { name: 'Arduino IDE', icon: <TensorFlowIcon /> },
+      { name: 'Embedded System', icon: <PyTorchIcon /> },
+      { name: 'IoT', icon: <HuggingFaceIcon /> },
+      { name: 'Firebase', icon: <LangChainIcon /> },
+      { name: 'TensorFlow', icon: <LangGraphIcon /> },
+      { name: 'Schematic Design', icon: <AWSIcon /> },
+      { name: 'GUI Design', icon: <DockerIcon /> },
+      { name: 'Sensor Integration', icon: <MLOpsIcon /> },
     ];
 
     return (
@@ -775,7 +775,7 @@ const Portfolio = () => {
         duration: 'Jul 2022 – Mar 2025',
         icon: <img src={dansLogo} alt="DANS Elektronik" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
         description: 'Have repaired of home appliances with 90% success rate, Assisted students in making and developing microcontroller-based thesis tools',
-        highlights: ['🎯 Repair - Home Aplication Elektronics', '⚡ Mikrokontroler', '📊 Soldering', '🤖 IoT integration']
+        highlights: ['🎯 Elektronics Repair', '👨🏻‍💻 Mikrokontroler Programing', '📊 ', '🛠️ Troubleshooting', '🔌 Soldering', '💡 Project Mentoring', '🔋 Power Electronics']
       },
       {
         company: 'Bengkulu University',
@@ -783,7 +783,7 @@ const Portfolio = () => {
         duration: 'Mar 2022 – Jul 2024',
         icon: <img src={elkomLogo} alt="ELKOM" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
         description: 'Teaching & practice students in Electronics and Telecommunications courses, Guiding Students in conducting Radio Frequency Experiments, and Teaching practice students about embedded systems and Arduino programming.',
-        highlights: ['🔗 Teaching & Practice', '🔄 Elektronics', '📦 Comunication Protocol', '📈 Arduino NRF2ln01']
+        highlights: ['👨‍🏫 Teaching & Practice', '🕹️ Elektronics', '📚 Training Assistant', '📈 Signal Processing' , '📟 Instrumentation' , '🎛️ Oscilloscope' , '🎤 ADC/DAC Electronics']
       }
     ];
 
@@ -1187,7 +1187,7 @@ const Portfolio = () => {
         duration: 'Feb 2024 – Jun 2024',
         icon: <img src={indobotLogo} alt="Indobot Academy" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
         description: 'Learn the basics to implementation of Internet of Things (IoT) in various projects. Using microcontrollers (ESP32, Arduino) and sensors to build IoT systems. Develop cloud-connected IoT applications and monitoring dashboards. Developed a prototype heart monitoring device using ESP32 and Firebase',
-        highlights: ['🔗 IoT Integration', '🔄 Firebase Database', '📦 Arduino Programing', '📈 Electrionics Explore']
+        highlights: ['📡 IoT Integration', '🔥 Firebase Database', '📦 Arduino Programing', '📈 Electrionics Explore']
       }
     ];
 
@@ -1211,7 +1211,7 @@ const Portfolio = () => {
             color: colors.dark,
             marginBottom: '24px',
           }}>
-            Internship Experience
+            Internship Experiences
           </h2>
           <div style={{
             width: '80px',
@@ -1344,55 +1344,32 @@ const Portfolio = () => {
   const OrganizationSection = () => {
     const organizations = [
       {
-        title: 'SPACECORE',
-        description: 'Built an device Weather Forecasting, uses Current weather and forecast - OpenWeatherMap for intelligent matching.',
-        icon: '🌦',
-        tags: ['OpenWeatherMap', 'Arduino', 'ESP8266', 'IoT', 'API Key'],
+        title: 'Campus Organization Orientation Program',
+        description: 'As a new student who moved far away from my hometown in Bengkulu, I had to quickly adapt to a different environment, culture, and even language. Moreover, the Electrical Engineering program is known to be challenging and demanding, which came as a surprise and required me to adjust rapidly. The orientation program (ospek) became an initial challenge I needed to face, but through this experience, my mental resilience was strengthened, and I became even more determined to pursue my Bachelor of Engineering degree.',
+        icon: '📝',
+        tags: ['Adaptability', 'Problem Solving', 'Time Management', 'Project Kreativitas', 'Team Collaboration', 'Communication', 'Leadership' , 'Mentoring', 'Teamwork' , 'Public Speaking'],
         links: [
-          { label: 'Video Demo', url: 'https://www.tiktok.com/@delektronics/video/7432196152742759686?is_from_webapp=1&sender_device=pc&web_id=7427748074817553938', type: 'demo'},
-          { label: 'GitHub', url: 'https://github.com/sahat17/Space_Core', type: 'code' }
+          { label: 'Video Demo', url: 'https://www.tiktok.com/@delektronics/video/7432196152742759686?is_from_webapp=1&sender_device=pc&web_id=7427748074817553938', type: 'demo'}
         ]
       },
       {
-        title: 'GLURICOL',
-        description: 'Built a application of technological innovation with a project entitled GLURICOL CHECKER  MEDICAL  HOME  Based  on  IoT  Monitoring  and  NON-Invasive:  3  In  1  Medical  Device  Innovation  to  measure  Uric  Acid, Cholesterol and Blood Sugar Levels.',
-        icon: '📄',
-        tags: ['Firebase', 'MIT APP Inventor', 'Arduino', 'ESP32', 'IoT'],
+        title: 'HIMATRO - Himpinan Mahasiswa Teknik Elektro',
+        description: 'Active as a member and staff of the Student Talent Development Division at HIMATRO Bengkulu University. Experienced in designing and mentoring Arduino-based projects and providing training to new students. Involved in various activities such as electronics project development, event coordination, publication design, activity documentation, and becoming an Arduino training instructor. Possesses good communication, leadership, and teamwork skills.',
+        icon: '📊',
+        tags: ['Teknis: Arduino Development' , 'Electronics Project Design & IoT' , 'Circuit Design & Testing' , 'Softskill: Team Leadership' , 'Project Coordination' , 'Event Management' , 'Public Speaking' , 'Teaching & Mentoring' , 'Communication Skills' , 'Team Collaboration' ],
         links: [
-          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_inovasiteknologi-iot-noninvasif-activity-7264428924762234881-nlHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' },
-          { label: 'GitHub', url: 'https://github.com/sahat17/Gluricol', type: 'code' }
+          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_inovasiteknologi-iot-noninvasif-activity-7264428924762234881-nlHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' }
         ]
       },
       {
-        title: 'AUPLINGS',
-        description: 'Built a application of science and technology with a project entitled "AUPLINGS (Automatic Plant Watering System) Based on IoT (Internet of Things) with Solar Cell Panel Partner of Bengkulu City Flower Plant Depot',
-        icon: '⌨️',
-        tags: ['Blynk', 'Arduino', 'ESP32', 'IoT'],
+        title: 'ERCOM - Engineering Research Community',
+        description: 'This Student Activity Unit is called the Engineering Research Community Student Activity Unit of the Faculty of Engineering, Bengkulu University Student Family, hereinafter abbreviated as UKM ERCOM FT KBM UNIB. UKM ERCOM FT KBM UNIB is a Campus Scientific Institution at the Faculty of Engineering level engaged in Development, Reasoning, and Research.',
+        icon: '💼',
+        tags: ['Secretariat Bureau', 'Interdisciplinary Research', 'Event Management', 'Public Speaking' , 'Teaching & Mentoring' , 'Communication Skills' , 'Team Collaboration'],
         links: [
-          { label: 'Documentation', url: 'https://drive.google.com/drive/folders/15dLaONwSouKztegQfU-IqK49rgxL8-Cz?usp=sharing', type: 'demo'},
-          { label: 'GitHub', url: 'https://github.com/sahat17/AUPLINGS', type: 'code' }
+          { label: 'Documentation', url: 'https://drive.google.com/drive/folders/15dLaONwSouKztegQfU-IqK49rgxL8-Cz?usp=sharing', type: 'demo'}
         ]
       },
-      {
-        title: 'pH Meausure IoT System',
-        description: 'Designed and implemented a device to measure pH using ESP32 and display monitorig to Tginspeak.',
-        icon: '🌐',
-        tags: ['Thingspeak', 'Arduino IDE', 'ESP32', 'Encoder-Decoder'],
-        links: [
-          { label: 'LinkedIn post', url: '', type: 'demo'},
-          { label: 'GitHub', url: 'https://github.com/ek-sai/Machine_Transliteration', type: 'code' }
-        ]
-      },
-      {       
-        title: 'IoT Weather Station',
-        description: 'Developed a device realtime weather station monitoring using ESP32 and Arduino IoT Aplocation.',
-        icon: '🤝',
-        tags: ['Arduino Cloud', 'Weather Station', 'ESP32', 'IoT'],
-        links: [
-          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_my-joki-skripsi-is-done-i-finish-the-project-activity-7255494699166138368-YaRA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' },
-          { label: 'GitHub', url: 'https://github.com/ek-sai/Meeting_Agent', type: 'code' }
-        ]
-      }
     ];
 
     return (
