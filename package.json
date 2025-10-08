@@ -1,10 +1,10 @@
 {
-  "name": "eswar-portfolio",
+  "name": "sahat-portfolio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Eswar Sai Korrapati's Portfolio - AI/ML Software Engineer",
-  "author": "Eswar Sai Korrapati",
+  "description": "Sahat M. Lumbantoruan's Portfolio - IoT Engineer",
+  "author": "Sahat M. Lumbantoruan",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -37,9 +37,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ek-sai/Portfolio.git"
+    "url": "https://github.com/sahat17/my-portfolio.git"
   },
-  "homepage": "https://eswarsaiportfolio.org",
+  "homepage": ".",
   "keywords": [
     "portfolio",
     "react",

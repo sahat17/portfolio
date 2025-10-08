@@ -198,75 +198,76 @@ const Portfolio = () => {
     );
   };
 
-  // Navigation Component (sticky, not fixed)
-  const Navigation = () => (
-    <nav style={{
-      position: 'sticky',
-      top: 0,
-      right: '32px',
-      zIndex: 1000,
-      background: colors.white,
-      borderRadius: '50px',
-      padding: '8px',
-      boxShadow: '0 8px 40px rgba(0, 0, 0, 0.1)',
-      border: `1px solid ${colors.white}`,
-      margin: '32px 0 0 auto',
-      width: 'fit-content',
-      backdropFilter: 'blur(10px)',
+// Navigation Component (sticky, not fixed)
+const Navigation = () => (
+  <nav style={{
+    position: 'sticky',
+    top: 0,
+    right: '24px',
+    zIndex: 1000,
+    background: colors.white,
+    borderRadius: '40px',
+    padding: '4px 8px',
+    boxShadow: '0 4px 20px rgba(0, 0, 0, 0.08)',
+    border: `1px solid ${colors.white}`,
+    margin: '24px 0 0 auto',
+    width: 'fit-content',
+    backdropFilter: 'blur(8px)',
+    transform: 'scale(0.95)', // sedikit kecilin seluruh nav bar
+  }}>
+    <div style={{
+      display: 'flex',
+      alignItems: 'center',
+      gap: '2px',
     }}>
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: '4px',
-      }}>
-        {navItems.map((item) => (
-          <button
-            key={item.id}
-            onClick={() => scrollToSection(item.id)}
-            style={{
-              background: 'transparent',
-              color: colors.dark,
-              border: 'none',
-              borderRadius: '40px',
-              padding: '12px 20px',
-              cursor: 'pointer',
-              transition: 'all 0.3s ease',
-              fontSize: '14px',
-              fontWeight: '500',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '8px',
-            }}
-            onMouseEnter={(e) => {
-              (e.target as HTMLElement).style.background = colors.white;
-              (e.target as HTMLElement).style.border = `2px solid ${colors.dark}`;
-            }}
-            onMouseLeave={(e) => {
-              (e.target as HTMLElement).style.background = 'transparent';
-              (e.target as HTMLElement).style.border = 'none';
-            }}
-          >
-            <span style={{ fontSize: '16px' }}>{item.icon}</span>
-            {item.label}
-          </button>
-        ))}
-      </div>
-    </nav>
-  );
+      {navItems.map((item) => (
+        <button
+          key={item.id}
+          onClick={() => scrollToSection(item.id)}
+          style={{
+            background: 'transparent',
+            color: colors.dark,
+            border: 'none',
+            borderRadius: '30px',
+            padding: '6px 12px',
+            cursor: 'pointer',
+            transition: 'all 0.3s ease',
+            fontSize: '13px',
+            fontWeight: '500',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '6px',
+          }}
+          onMouseEnter={(e) => {
+            (e.target as HTMLElement).style.background = colors.white;
+            (e.target as HTMLElement).style.border = `1px solid ${colors.dark}`;
+          }}
+          onMouseLeave={(e) => {
+            (e.target as HTMLElement).style.background = 'transparent';
+            (e.target as HTMLElement).style.border = 'none';
+          }}
+        >
+          <span style={{ fontSize: '14px' }}>{item.icon}</span>
+          {item.label}
+        </button>
+      ))}
+    </div>
+  </nav>
+);
 
   // Logo component
   const Logo = () => (
     <div style={{
       position: 'fixed',
-      top: '32px',
-      left: '32px',
+      top: '20px',
+      left: '20px',
       zIndex: 1000,
       fontSize: '2rem',
-      fontWeight: '800',
+      fontWeight: '500',
       color: colors.dark,
       fontFamily: 'monospace',
     }}>
-      SML
+      SM_
     </div>
   );
 
@@ -576,10 +577,20 @@ const Portfolio = () => {
             fontSize: '3rem',
             fontWeight: '800',
             color: colors.dark,
-            marginBottom: '24px',
+            marginBottom: '0px',
           }}>
             About Me
           </h2>
+          {/* Tambahkan subtitle di bawah judul */}
+        <p style={{
+          fontSize: '1.2rem',
+          fontWeight: '500',
+          color: colors.gray,
+          marginBottom: '24px',
+          letterSpacing: '0.5px',
+        }}>
+          ~Transforming ideas into digital experiences~
+        </p>
           <div style={{
             width: '80px',
             height: '4px',
@@ -632,7 +643,7 @@ const Portfolio = () => {
               textAlign: 'center',
             }}>
               With 3+ years of experience as a technician in my own business and Internship Experience at PLTA & PLTU as Maintanance Role,  
-              Study Independen Machine Learning at Bangkit Academy and  IoT role at Indobot Academy, as the provincial champion inovation.
+              Study Independen Machine Learning at Bangkit Academy and  IoT role at Indobot Academy.
             </p>
             
             <div style={{ textAlign: 'left', marginTop: '32px' }}>
@@ -773,9 +784,11 @@ const Portfolio = () => {
         company: 'DANS Elektronik - Owner',
         title: 'Technician – Service Repairing',
         duration: 'Jul 2022 – Mar 2025',
+        links: [
+          { label: 'Location', url: 'https://maps.app.goo.gl/jWDStmVzbXfMQGq46', type: 'demo'}],
         icon: <img src={dansLogo} alt="DANS Elektronik" style={{ width: 48, height: 48, borderRadius: 12, background: '#fff', objectFit: 'contain', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }} />, 
-        description: 'Have repaired of home appliances with 90% success rate, Assisted students in making and developing microcontroller-based thesis tools',
-        highlights: ['🎯 Elektronics Repair', '👨🏻‍💻 Mikrokontroler Programing', '📊 ', '🛠️ Troubleshooting', '🔌 Soldering', '💡 Project Mentoring', '🔋 Power Electronics']
+        description: 'Have repaired of home appliances with 90% success rate, Assisted students in making and developing microcontroller-based thesis tools. Location: https://maps.app.goo.gl/jWDStmVzbXfMQGq46',
+        highlights: ['🎯 Elektronics Repair', '👨🏻‍💻 Mikrokontroler Programing', '📊 Team Coordination', '🛠️ Troubleshooting', '🔌 Soldering', '💡 Project Mentoring', '🔋 Power Electronics']
       },
       {
         company: 'Bengkulu University',
@@ -1349,7 +1362,7 @@ const Portfolio = () => {
         icon: '📝',
         tags: ['Adaptability', 'Problem Solving', 'Time Management', 'Project Kreativitas', 'Team Collaboration', 'Communication', 'Leadership' , 'Mentoring', 'Teamwork' , 'Public Speaking'],
         links: [
-          { label: 'Video Demo', url: 'https://www.tiktok.com/@delektronics/video/7432196152742759686?is_from_webapp=1&sender_device=pc&web_id=7427748074817553938', type: 'demo'}
+          { label: 'Documentation', url: 'https://www.tiktok.com/@delektronics/video/7432196152742759686?is_from_webapp=1&sender_device=pc&web_id=7427748074817553938', type: 'demo'}
         ]
       },
       {
@@ -1358,7 +1371,7 @@ const Portfolio = () => {
         icon: '📊',
         tags: ['Teknis: Arduino Development' , 'Electronics Project Design & IoT' , 'Circuit Design & Testing' , 'Softskill: Team Leadership' , 'Project Coordination' , 'Event Management' , 'Public Speaking' , 'Teaching & Mentoring' , 'Communication Skills' , 'Team Collaboration' ],
         links: [
-          { label: 'LinkedIn post', url: 'https://www.linkedin.com/posts/sahatm_inovasiteknologi-iot-noninvasif-activity-7264428924762234881-nlHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' }
+          { label: 'Documentation', url: 'https://www.linkedin.com/posts/sahatm_inovasiteknologi-iot-noninvasif-activity-7264428924762234881-nlHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJYH_wBQsssNdkAiTesiIviq6wXEUJiVN4', type: 'demo' }
         ]
       },
       {
